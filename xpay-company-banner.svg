@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080B0D"/><stop offset="1" stop-color="#15201B"/></linearGradient><radialGradient id="glow"><stop stop-color="#B6F55C" stop-opacity=".15"/><stop offset="1" stop-color="#B6F55C" stop-opacity="0"/></radialGradient><linearGradient id="line"><stop stop-color="#B6F55C"/><stop offset="1" stop-color="#45682E" stop-opacity=".1"/></linearGradient></defs>
+<rect width="1600" height="560" rx="24" fill="url(#bg)"/>
+<ellipse cx="1280" cy="280" rx="490" ry="430" fill="url(#glow)"/>
+<g fill="none" stroke="#B6F55C" stroke-opacity=".12"><circle cx="1390" cy="280" r="170"/><circle cx="1390" cy="280" r="245"/><circle cx="1390" cy="280" r="320"/><path d="M920 0v560M1000 0v560M1080 0v560M1160 0v560M1240 0v560M1320 0v560M1400 0v560M1480 0v560M1560 0v560M920 80h680M920 160h680M920 240h680M920 320h680M920 400h680M920 480h680" stroke-opacity=".035"/></g>
+<g transform="translate(64 52) scale(.9)"><defs>
+    <linearGradient id="xpayMark" x1="0" y1="64" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5FAE12"/>
+      <stop offset="0.5" stop-color="#7ED321"/>
+      <stop offset="1" stop-color="#B6F55C"/>
+    </linearGradient>
+  </defs>
+  <g stroke-width="4" stroke-linejoin="round">
+    <path fill="#FFFFFF" stroke="#FFFFFF" d="M32,25 L13.5,6.5 L6.5,13.5 L25,32 Z"/>
+    <path fill="url(#xpayMark)" stroke="url(#xpayMark)" d="M32,25 L50.5,6.5 L57.5,13.5 L39,32 Z"/>
+    <path fill="#FFFFFF" stroke="#FFFFFF" d="M39,32 L57.5,50.5 L50.5,57.5 L32,39 Z"/>
+    <path fill="url(#xpayMark)" stroke="url(#xpayMark)" d="M25,32 L6.5,50.5 L13.5,57.5 L32,39 Z"/>
+  </g>
+</g>
+<text x="134" y="96" fill="#F6F8F5" font-family="Arial,Helvetica,sans-serif" font-size="49" font-weight="800" letter-spacing="2">PAY</text>
+<text x="66" y="169" fill="#B6F55C" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="3">THE PAYMENT LAYER FOR THE AUTONOMOUS ECONOMY</text>
+<text x="60" y="265" fill="#F5F6F5" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Payments for an</text>
+<text x="60" y="350" fill="#F5F6F5" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="-3">autonomous world.</text>
+<text x="65" y="406" fill="#AAB4AB" font-family="Arial,Helvetica,sans-serif" font-size="23">Programmable payments for businesses, APIs and agents.</text>
+<path d="M64 452h890" stroke="#B6F55C" stroke-opacity=".18"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#D9E1D7"><circle cx="72" cy="492" r="5" fill="#B6F55C"/><text x="90" y="498">x402</text><text x="190" y="498">Base + BNB Chain</text><text x="425" y="498">USDC settlement</text></g>
+<g transform="translate(1125 121)"><path d="M4 0h294a24 24 0 0 1 24 24v271a24 24 0 0 1-24 24H4a24 24 0 0 1-24-24V24A24 24 0 0 1 4 0" fill="#0B1410" stroke="#B6F55C" stroke-opacity=".27"/><text x="12" y="48" fill="#92A88D" font-family="monospace" font-size="16">PAYMENT FLOW</text><path d="M12 71h278" stroke="#B6F55C" stroke-opacity=".16"/><g font-family="monospace" font-size="20"><text x="12" y="116" fill="#EFF4EA">Request a resource</text><text x="12" y="167" fill="#A6B49F">402 Payment Required</text><path d="M12 191h278" stroke="#B6F55C" stroke-opacity=".16"/><text x="12" y="232" fill="#B6F55C">Authorize + settle</text><text x="12" y="280" fill="#EFF4EA">200 OK · Access</text></g></g>
+<path d="M978 280h124" stroke="url(#line)" stroke-width="2"/><circle cx="1077" cy="280" r="5" fill="#B6F55C"/>
+</svg>
