@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://x-pay.llc"><img src="https://raw.githubusercontent.com/x-pay-lab-limited/.github/main/xpay-company-banner.svg" alt="XPay — Payments for an autonomous world" width="100%" /></a>
+<a href="https://x-pay.llc"><img src="https://raw.githubusercontent.com/x-pay-lab-limited/.github/main/xpay-company-banner.gif" alt="XPay — Payments for an autonomous world" width="100%" /></a>
 
 ### The payment layer for businesses, APIs and AI agents.
 
